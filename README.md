@@ -1,48 +1,101 @@
-# Hi there, I'm Shaikh Salim Samir! 👋
+# 👋 Hi, I'm **Shaikh Salim Samir**
 
-I am an aspiring **Cybersecurity professional** and **B.Tech student** at D.Y. Patil University. I am passionate about building secure, privacy-first applications and exploring the depths of network security.
+🎓 **B.Tech Computer Science Engineering (Cybersecurity)**  
+📍 D.Y. Patil University, Navi Mumbai  
+🚀 Passionate about building **secure, privacy-first applications** and leveraging **AI to accelerate development**
 
-### 🛡️ Cybersecurity Focus
-- **Simulations:** Successfully completed job simulations with Mastercard, TCS, and Datacom.
-- **Interests:** Identity & Access Management (IAM), Network Traffic Analysis, and Security Automation.
-- **Current Learning:** Deepening my expertise in **Wireshark** and **Python for Security**.
-
-### 🚀 Featured Projects
-
-#### 🔐 [BlindVault](https://github.com/yourusername/blindvault)
-*Secure, Zero-Knowledge File Storage*
-- Privacy-first web app with 4-digit passcode protection.
-- Zero-knowledge architecture: only the owner can access data.
-
-#### 📊 [DailyBalance](https://github.com/yourusername/dailybalance)
-*Privacy-First Accounting Management*
-- PWA for personal and small business accounting.
-- Supports Bank Reconciliation Statements (BRS) and CSV/PDF data exports.
-
-#### 📝 [Daily Journal](https://github.com/yourusername/dailyjournal)
-*Secure Offline Writing App*
-- A user-friendly PWA with dark mode and local device encryption.
-- Fully offline functionality with PDF export capabilities.
-
-#### 🖋️ [InkTales](https://github.com/yourusername/inktales)
-*Responsive Storytelling Platform*
-- A distraction-free reading platform for serialized fiction.
-- Built with a focus on clean UI/UX and responsive design.
-
-#### 🌱 [Personal Growth Tracker](https://github.com/yourusername/growth-tracker)
-*Habit & Goal Monitoring*
-- A tool designed to help users monitor discipline and track self-improvement.
+I am a fast learner with strong leadership qualities, currently working on self-initiated mini projects to sharpen my cybersecurity and development skills.
 
 ---
 
-### 🛠️ Technical Toolkit
-- **Languages:** Python, JavaScript, HTML5, CSS3
-- **Security Tools:** Wireshark, IAM Frameworks, Risk Assessment
-- **Web Tech:** Progressive Web Apps (PWA), Local Storage API, Zero-Knowledge Design
-
-### 📫 Connect with me:
-- **LinkedIn:** [Samir Shaikh](https://www.linkedin.com/in/samir-shaikh-a7365a330/)
-- **Email:** [Your Email Here]
+## 🛡️ Cybersecurity Focus
+- ✅ Completed **Cybersecurity Job Simulations** with **Mastercard, TCS, and Datacom**
+- 🔐 Interests:  
+  - Identity & Access Management (IAM)  
+  - Network Traffic Analysis  
+  - Security Automation & Privacy-First Design
+- 📚 Currently Learning:  
+  - **Wireshark (Deep Packet Analysis)**  
+  - **Python for Cybersecurity**
 
 ---
-*“Security is not a product, but a process.”*
+
+## 🚀 Featured Projects
+
+### 🔐 **BlindVault**
+*Secure Zero-Knowledge File Storage*  
+- Privacy-first web application with 4-digit passcode protection  
+- Zero-knowledge architecture — only the owner can access data  
+
+### 📊 **DailyBalance**
+*Privacy-First Accounting Management (PWA)*  
+- Personal & small business accounting  
+- Bank Reconciliation Statements (BRS)  
+- CSV & PDF exports  
+
+### 📝 **Daily Journal**
+*Secure Offline Writing App*  
+- Fully offline PWA with local encryption  
+- Dark mode & PDF export  
+
+### 🖋️ **InkTales**
+*Responsive Storytelling Platform*  
+- Clean, distraction-free reading experience  
+- Fully responsive UI/UX  
+
+### 🌱 **Personal Growth Tracker**
+*Habit & Discipline Monitoring Tool*  
+- Track habits, goals, and self-improvement progress  
+
+---
+
+## 💻 Tech Stack
+
+### Languages & Web
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
+
+### Security & Tools
+- Wireshark  
+- Network Traffic Analysis  
+- Identity & Access Management (IAM)  
+- Risk Assessment  
+- Zero-Knowledge Architecture  
+- Progressive Web Apps (PWA)
+
+---
+
+## 🌐 Connect With Me
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/i_am_.samir/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samir-shaikh-a7365a330/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:i.am.samir0725@gmail.com)
+
+---
+
+## 📊 GitHub Stats
+![](https://github-readme-stats.vercel.app/api?username=ShaikhSahaab&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=ShaikhSahaab&theme=blue_navy&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShaikhSahaab&theme=blue_navy&hide_border=false&layout=compact)
+
+---
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=ShaikhSahaab&theme=blue_navy&margin-w=4)
+
+---
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+
+[![](https://visitcount.itsvg.in/api?id=ShaikhSahaab&icon=0&color=0)](https://visitcount.itsvg.in)
+
+> **“Security is not a product, but a process.”**
